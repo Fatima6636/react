@@ -1,0 +1,110 @@
+ .body {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     min-height: 100vh;
+     padding: 20px;
+ }
+
+ .testimonials-section {
+     max-width: 800px;
+     width: 100%;
+     padding: 40px;
+     position: relative;
+ }
+
+ .testimonials-section h2 {
+     text-align: center;
+     color: #2c3e50;
+     margin-bottom: 40px;
+     font-weight: 600;
+     font-size: 32px;
+     position: relative;
+ }
+
+
+
+ .testimonial-card {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     text-align: center;
+     padding: 20px;
+ }
+
+ .profile-image {
+     width: 100px;
+     height: 100px;
+     border-radius: 50%;
+     overflow: hidden;
+     margin-bottom: 25px;
+     border: 4px solid #ecf0f1;
+     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+ }
+
+ .profile-image img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+ }
+
+ .quote {
+     font-size: 18px;
+     line-height: 1.7;
+     color: #555;
+     margin-bottom: 25px;
+     font-style: italic;
+     position: relative;
+     padding: 0 20px;
+ }
+
+
+
+ .author {
+     font-size: 20px;
+     font-weight: 600;
+     color: #2c3e50;
+     margin-bottom: 5px;
+ }
+
+ .position {
+     color: #7f8c8d;
+     font-size: 16px;
+     margin-bottom: 20px;
+ }
+
+
+ .navigation {
+     display: flex;
+     justify-content: center;
+     gap: 15px;
+     margin-top: 20px;
+ }
+
+ .nav-dot {
+     width: 12px;
+     height: 12px;
+     border-radius: 50%;
+     background: #bdc3c7;
+     cursor: pointer;
+     transition: all 0.3s ease;
+ }
+
+ .nav-dot.active {
+     background: #3498db;
+     transform: scale(1.2);
+ }
+
+ .company-link {
+     display: inline-block;
+     margin-top: 15px;
+     color: #3498db;
+     text-decoration: none;
+     font-size: 14px;
+     transition: color 0.3s;
+ }
+
+ .company-link:hover {
+     color: #2980b9;
+     text-decoration: underline;
+ }
